@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Web Developer</title>
+
+  <!-- styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+
+  <!-- main script -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Custom target cursor (place target.png in same folder) -->
+  <div id="cursor" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" role="banner">
+    <a class="brand" href="#home">Tadepalli Jashwanth Sagar<span class="accent">.</span></a>
+
+    <nav id="nav-links" role="navigation" aria-label="Primary">
+      <a class="nav-link" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#certifications">Certifications</a>
+      <a class="nav-link" href="#footer">Footer</a>
+    </nav>
+
+    <button id="menu" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="section hero">
+      <div class="container hero-inner reveal">
+        <div class="badge">Web Developer</div>
+        <h1 class="title glow-text">Hi — I'm Sagar, a Full-Stack Developer</h1>
+        <p class="subtitle">
+          A responsive personal portfolio website built using HTML, CSS, and JavaScript, designed to showcase skills, certifications, and projects across all devices
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#about">About me</a>
+        </div>
+      </div>
+      <div class="bg-grid" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid reveal">
+        <div class="about-image-wrap">
+          <!-- default profile image (unsplash) -->
+          <img class="about-image" src="images/my_image.jpg" alt="Alex profile photo">
+        </div>
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I’m a Computer Science student passionate about problem-solving and constantly exploring new skills. Currently, I’m focused on building projects with HTML, CSS, and JavaScript while learning React to strengthen my frontend development expertise.
+          </p>
+          <p>
+            Beyond web development, I’m an enthusiast in machine learning and have started learning its fundamentals. I enjoy tackling algorithmic challenges, experimenting with new technologies, and continuously improving my technical and creative abilities.
+          </p>
+          <a class="btn ghost" href="#skills">See Skills</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container reveal">
+        <h2 class="center">Skills & Competitive Coding</h2>
+
+        <!-- LeetCode pair (heatmap + pie) -->
+        <div class="paired-wrap">
+          <div class="paired" id="leet-pair">
+            <div class="panel">
+              <h3>LeetCode Heatmap</h3>
+              <!-- sample working heatmap image (demo username) -->
+              <img id="leetcode-heatmap" class="heatmap" alt="LeetCode heatmap"
+                   src="https://leetcard.jacoblin.cool/Jashwanth_Sagar?theme=dark&font=Inter&ext=heatmap">
+            </div>
+
+            <div class="panel">
+              <h3>Solved Breakdown</h3>
+              <canvas id="leetcodePie" class="chart-canvas" aria-label="LeetCode solved breakdown"></canvas>
+              <div id="leetcodeCounts" class="muted small">Loading solved counts…</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HackerRank Badges -->
+    <div class="paired-wrap">
+      
+  <!-- HackerRank Badges -->
+  <div class="panel">
+    <h3>HackerRank Badges</h3>
+    <div class="badges">
+      <div class="badge">
+        <img src="images/problem-solving.svg" alt="Problem Solving">
+        <span>Problem Solving</span>
+        <div class="stars">⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/c++.svg" alt="C++">
+        <span>C++</span>
+        <div class="stars">⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/java.svg" alt="Java">
+        <span>Java</span>
+        <div class="stars">⭐⭐⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/python.svg" alt="Python">
+        <span>Python</span>
+        <div class="stars">⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/sql.svg" alt="SQL">
+        <span>SQL</span>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/c.svg" alt="C">
+        <span>C</span>
+        <div class="stars">⭐⭐⭐</div>
+      </div>
+
+      <div class="badge">
+        <img src="images/10.svg" alt="10 Days of JS">
+        <span>10 Days of JS</span>
+        <div class="stars">⭐⭐</div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+    <!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container reveal">
+    <h2 class="center">Projects</h2>
+    <div class="grid cards" id="project-grid">
+      
+      <!-- Rock Paper Scissors -->
+      <article class="card clickable" data-url="https://jashwanth6215.github.io/Rock-Paper-Scissors/" title="View Rock Paper Scissors Project">
+        <div class="card-media" style="background-image:url('images/rock.png');"></div>
+        <div class="card-body">
+          <h3>Rock-Paper-Scissors Game</h3>
+          <p>A simple and interactive game built with HTML, CSS, and JavaScript. Play against the computer and test your luck!</p>
+        </div>
+      </article>
+
+      <!-- Tic Tac Toe -->
+      <article class="card clickable" data-url="https://jashwanth6215.github.io/tic-tac-toe/" title="View Tic Tac Toe Project">
+        <div class="card-media" style="background-image:url('images/tic.png');"></div>
+        <div class="card-body">
+          <h3>Tic Tac Toe</h3>
+          <p>A two-player Tic Tac Toe game made with HTML, CSS, and JavaScript. Fun and simple with clean UI.</p>
+        </div>
+      </article>
+
+      <!-- MediQ -->
+      <article class="card clickable" data-url="https://jashwanth6215.github.io/Iship-1/" title="View MediQ Project">
+        <div class="card-media" style="background-image:url('images/madiq.png');"></div>
+        <div class="card-body">
+          <h3>MediQ</h3>
+          <p>An online slot-booking app for patients — book doctor appointments, view doctor & patient dashboards, and manage slots easily. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <div class="container reveal">
+        <h2 class="center">Certifications</h2>
+        <div class="grid certs">
+
+          <!-- Oracle Java Fundamentals -->
+          <article class="cert">
+            <img src="certifications/java_thumbnail.jpg" alt="Oracle Java Fundamentals Certificate">
+            <div class="cert-body">
+              <h3>Oracle Java Fundamentals</h3>
+              <p>Certified in Java fundamentals by Oracle – core programming concepts, OOP, and problem-solving.</p>
+              <a class="btn ghost" href="certifications/java_fundamentals.pdf" target="_blank">View</a>
+              <a class="btn primary" href="certifications/java_fundamentals.pdf" download>Download</a>
+            </div>
+          </article>
+
+          <!-- Infosys HTML5 Certificate -->
+          <article class="cert">
+            <img src="certifications/html.png" alt="Infosys HTML5 Certificate">
+            <div class="cert-body">
+              <h3>Infosys HTML5 - The Language</h3>
+              <p>Certified by Infosys Springboard in HTML5 covering core concepts, elements, and structures.</p>
+              <a class="btn ghost" href="certifications/HTML.pdf" target="_blank">View</a>
+              <a class="btn primary" href="certifications/HTML.pdf" download>Download</a>
+            </div>
+          </article>
+
+          <!-- Cisco C++ Essentials -->
+          <article class="cert">
+            <img src="certifications/c++.png" alt="Cisco C++ Essentials Certificate">
+            <div class="cert-body">
+              <h3>Cisco C++ Essentials</h3>
+              <p>Certified in C++ Essentials by Cisco – covering syntax, OOP, problem-solving, and fundamental programming concepts.</p>
+              <a class="btn ghost" href="certifications/c++.pdf" target="_blank">View</a>
+              <a class="btn primary" href="certifications/c++.pdf" download>Download</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Sagar</strong> — Frontend Developer & ML learner
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/jashwanth6215" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/jashwanth-sagar-332066291/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn tiny ghost" href="#home">Back to top</a>
+        </div>
+      </div>
+      <div class="container small muted" style="text-align:center; margin-top:.6rem;">
+        © <span id="year"></span> Sagar — All rights reserved.
+      </div>
+    </footer>
+
+  </main>
+</body>
+</html>
